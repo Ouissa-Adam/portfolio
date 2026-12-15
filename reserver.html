@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelGo - Réservation</title>
+  <link rel="stylesheet" href="reserver.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">
+          <img src="photos/logo travel.jpeg" alt=""> TravelGo
+        </a>
+        <ul class="links">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="PROJECT2.HTML">Destinations</a></li>
+            <li><a href="PROJECT3.HTML">Voyages</a></li>
+            <li><a href="PROJECT4.HTML">À propos</a></li>
+            <li><a href="PROJECT5.html">Contact</a></li>
+        </ul>
+        <a href="reserver.html" class="reserve">Réserver</a>
+    </header>
+
+  <section class="form-section">
+    <span class="subtitle">- RÉSERVATION -</span>
+    <h1>Réservez votre prochain voyage</h1>
+    <p class="desc">Remplissez le formulaire ci-dessous et notre équipe vous contactera sous 24h.</p>
+
+    <form class="booking-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nom complet</label>
+          <input type="text" placeholder="Ex: Ahmed Alami" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="exemple@email.com" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Téléphone</label>
+          <input type="tel" placeholder="+212 6 00 00 00 00" required>
+        </div>
+        <div class="form-group">
+          <label>Destination / Voyage</label>
+          <select required>
+            <option value="">Choisir une option...</option>
+            <option value="marrakech">Weekend au Maroc (Marrakech) - 190€</option>
+            <option value="paris">Voyage à Paris - 490€</option>
+            <option value="istanbul">Séjour à Istanbul - 590€</option>
+            <option value="bali">Découverte de Bali - 890€</option>
+            <option value="agadir">Séjour à Agadir</option>
+            <option value="chefchaouen">Excursion Chefchaouen</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date de départ</label>
+          <input type="date" required>
+        </div>
+        <div class="form-group">
+          <label>Nombre de voyageurs</label>
+          <input type="number" min="1" max="20" value="1" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Remarques ou demandes spéciales</label>
+        <textarea rows="4" placeholder="Précisez vos préférences (hôtel, transport, etc.)..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Confirmer la réservation &rarr;</button>
+    </form>
+  </section>
+   <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3 class="footer-logo">TravelGo</h3>
+      <p>Votre partenaire de confiance pour découvrir les plus belles destinations à travers le monde.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email : contact@travelgo.com</p>
+      <p>Téléphone : +212 6 12 34 56 78</p>
+      <p>Adresse : Marrakech, Maroc</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 TravelGo. Tous droits réservés.</p>
+  </div>
+</footer>
+</body>
+</html>
